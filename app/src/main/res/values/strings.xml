@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Lecture Mode Controller</string>
+    <string name="accessibility_service_name">Lecture Mode Controller</string>
+    <string name="notification_listener_name">Lecture Mode Media Session Access</string>
+    <string name="accessibility_description">Receives hardware volume-key events only to remap them to media seeking while Lecture Mode is enabled. Does not inspect screen content.</string>
+</resources>

@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.LectureModeController" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:statusBarColor">#081321</item>
+        <item name="android:navigationBarColor">#081321</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">#081321</item>
+    </style>
+</resources>

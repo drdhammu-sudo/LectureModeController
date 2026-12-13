@@ -1,0 +1,1 @@
+# No custom ProGuard rules are required for this debug-first personal app.\n

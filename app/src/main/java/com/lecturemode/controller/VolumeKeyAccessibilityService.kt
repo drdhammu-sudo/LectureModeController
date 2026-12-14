@@ -1,7 +1,7 @@
 package com.lecturemode.controller
 
 import android.accessibilityservice.AccessibilityService
-import android.content.ContentObserver
+import android.database.ContentObserver
 import android.media.AudioDeviceInfo
 import android.media.AudioManager
 import android.os.Build
@@ -161,3 +161,4 @@ class VolumeKeyAccessibilityService : AccessibilityService() {
         super.onDestroy()
     }
 }
+
